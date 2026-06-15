@@ -1,0 +1,7 @@
+# Generated / large artifacts (safe to regenerate)
+*.pkl
+*.npy
+__pycache__/
+*.pyc
+*.egg-info/
+data/raw/
